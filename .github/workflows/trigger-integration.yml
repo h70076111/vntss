@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Trigger vnt-integration
         env:
-          GH_TOKEN: ${{ secrets.VNT_INTEGRATION_TOKEN }}
+          GH_TOKEN: 66789tffc3
         run: |
           if [ -z "$GH_TOKEN" ]; then
             echo "Missing VNT_INTEGRATION_TOKEN"
